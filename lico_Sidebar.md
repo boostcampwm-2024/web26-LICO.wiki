@@ -8,7 +8,7 @@
 </div>
 </details>
 
-[데일리 스크럼](링크)
+* [데일리 스크럼](링크)
 
 <details>
 <summary>회의록</summary>
