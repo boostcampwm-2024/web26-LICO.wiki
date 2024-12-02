@@ -34,8 +34,9 @@
 <summary>회고록</summary>
 <div markdown="1">
 
-* [개인회고](링크)
-* [팀회고](링크)
+* [week1](1주차-멘토링-일지)
+* [week2](3주차-멘토링-일지)
+* [week3](5주차-멘토링-일지)
 
 </div>
 </details>
