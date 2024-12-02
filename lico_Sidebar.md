@@ -20,15 +20,6 @@
 </details>
 
 <details>
-<summary>회의록</summary>
-<div markdown="1">
-
-안녕
-
-</div>
-</details>
-
-<details>
 <summary>개발일지</summary>
 <div markdown="1">
 
