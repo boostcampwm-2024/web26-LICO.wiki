@@ -12,6 +12,7 @@
 <summary>회의록</summary>
 <div markdown="1">
 * [데일리 스크럼](링크)
+* [회의록](회의록)
 
 안녕
 
