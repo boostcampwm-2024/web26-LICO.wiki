@@ -11,7 +11,7 @@
 <details>
 <summary>회의록</summary>
 <div markdown="1">
-* [데일리 스크럼](https://far-woodwind-e60.notion.site/12daf9f4d256802fbc3ae53e4ba22513?pvs=4)
+* [데일리 스크럼](링크)
 
 안녕
 
