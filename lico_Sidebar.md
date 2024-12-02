@@ -1,6 +1,11 @@
-## 소개
+<summary>소개</summary>
+<div markdown="1">
+
 * [프로젝트 소개](링크)
 * [팀원 소개](링크)
+
+</div>
+</details>
 
 ## 문서
 ### 데일리 스크럼
