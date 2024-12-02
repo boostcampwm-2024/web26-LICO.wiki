@@ -2,7 +2,7 @@
 <summary>소개</summary>
 <div markdown="1">
 
-* [프로젝트 소개](링크)
+* [프로젝트 소개](Home)
 * [팀원 소개](링크)
 
 </div>
