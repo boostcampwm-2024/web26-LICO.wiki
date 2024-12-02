@@ -73,17 +73,55 @@
 <summary>발표자료</summary>
 <div markdown="1">
 
-* [week1(key)](https://drive.google.com/file/d/1AnGerksRkng6XQtzJ4-eQQ78107pHlI6/view?usp=drive_link)
-* [week1(pdf)](https://drive.google.com/file/d/1lirz0kPY8uq2sOHah2glyIT1YNzl1qnc/view?usp=drive_link)
-* [week2(key)](https://drive.google.com/file/d/1MMhShZsZnBNu-mAXVaFaLQ7dHeYbuScm/view?usp=drive_link)
-* [week2(pdf)](https://drive.google.com/file/d/1zP1ushwGemZs1amJpLOENaxGBSLZtFC6/view?usp=drive_link)
-* [week3(key)](https://drive.google.com/file/d/1PWnascrr81Fs2HvU2rfkfCDl7tTPkLDD/view?usp=drive_link)
-* [week3(pdf)](https://drive.google.com/file/d/1VJSqXY8IY2lLP06utqbv3K1sa0s4CPmI/view?usp=drive_link)
-* [week4(key)](https://drive.google.com/file/d/1JKrIRxxBGmpzV3L3feFqICy-wra-TRQJ/view?usp=drive_link)
-* [week4(pdf)](https://drive.google.com/file/d/1PWDdYRXX9Ub0_GniBhPzNLvzUwmCOIsO/view?usp=drive_link)
-* [week5(key)](https://drive.google.com/file/d/1dgwJnuYP6NH4VhU6dIi2tjztNtvgyzLC/view?usp=drive_link)
-* [week5(ppt)](https://docs.google.com/presentation/d/1o1GDRhIYK8CN_ImLgX7Ek5HAuKQZuNaC/edit?usp=drive_link&ouid=103799174752249272706&rtpof=true&sd=true)
+<details>
+<summary>week1</summary>
+<div markdown="1">  
+<ul>
+<li><a href="https://drive.google.com/file/d/1AnGerksRkng6XQtzJ4-eQQ78107pHlI6/view?usp=drive_link">week1(key)</a></li>
+<li><a href="https://drive.google.com/file/d/1lirz0kPY8uq2sOHah2glyIT1YNzl1qnc/view?usp=drive_link">week1(pdf)</a></li>
+</ul>
+</div>
+</details>
 
+<details>
+<summary>week2</summary>
+<div markdown="1">
+<ul>
+<li><a href="https://drive.google.com/file/d/1MMhShZsZnBNu-mAXVaFaLQ7dHeYbuScm/view?usp=drive_link">week2(key)</a></li>
+<li><a href="https://drive.google.com/file/d/1zP1ushwGemZs1amJpLOENaxGBSLZtFC6/view?usp=drive_link">week2(pdf)</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>week3</summary>
+<div markdown="1">
+<ul>
+<li><a href="https://drive.google.com/file/d/1PWnascrr81Fs2HvU2rfkfCDl7tTPkLDD/view?usp=drive_link">week3(key)</a></li>
+<li><a href="https://drive.google.com/file/d/1VJSqXY8IY2lLP06utqbv3K1sa0s4CPmI/view?usp=drive_link">week3(pdf)</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>week4</summary>
+<div markdown="1">
+<ul>
+<li><a href="https://drive.google.com/file/d/1JKrIRxxBGmpzV3L3feFqICy-wra-TRQJ/view?usp=drive_link">week4(key)</a></li>
+<li><a href="https://drive.google.com/file/d/1PWDdYRXX9Ub0_GniBhPzNLvzUwmCOIsO/view?usp=drive_link">week4(pdf)</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>week5</summary>
+<div markdown="1">
+<ul>
+<li><a href="https://drive.google.com/file/d/1dgwJnuYP6NH4VhU6dIi2tjztNtvgyzLC/view?usp=drive_link">week5(key)</a></li>
+<li><a href="https://docs.google.com/presentation/d/1o1GDRhIYK8CN_ImLgX7Ek5HAuKQZuNaC/edit?usp=drive_link&ouid=103799174752249272706&rtpof=true&sd=true">week5(ppt)</a></li>
+</ul>
+</div>
+</details>
 
 </div>
 </details>
