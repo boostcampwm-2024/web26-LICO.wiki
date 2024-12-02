@@ -38,7 +38,7 @@
 </details>
 
 <details>
-<summary>멘토링일지</summary>
+<summary>멘토링 일지</summary>
 <div markdown="1">
 
 * [week1](1주차-멘토링-일지)
