@@ -6,14 +6,24 @@
 * [팀원 소개](링크)
 
 </div>
+</details>
 
 [데일리 스크럼](링크)
+
 <details>
 <summary>회의록</summary>
 <div markdown="1">
 
-* [프로젝트 소개](링크)
-* [팀원 소개](링크)
+안녕
+
+</div>
+</details>
+
+<details>
+<summary>회의록</summary>
+<div markdown="1">
+
+안녕
 
 </div>
 </details>
@@ -27,18 +37,31 @@
 
 </div>
 </details>
+
 <details>
-## 문서
-### 데일리 스크럼
+<summary>회고록</summary>
+<div markdown="1">
 
-* [12/02(월)](노션 링크)
-* [개발 일지](노션 링크)
-## 회고록
-* [개인 회고](노션 링크)
-* [팀 회고](노션 링크)
-* [멘토링 일지](노션 링크)
+* [개인회고](링크)
+* [팀회고](링크)
 
-## 트러블 슈팅
-* [트러블 슈팅](페이지 링크)
-* [트러블 슈팅](페이지 링크)
-* [트러블 슈팅](페이지 링크)
+</div>
+</details>
+
+<details>
+<summary>멘토링일지</summary>
+<div markdown="1">
+
+* [개인회고](링크)
+
+</div>
+</details>
+
+<details>
+<summary>트러블 슈팅</summary>
+<div markdown="1">
+
+* [개인회고](링크)
+
+</div>
+</details>
