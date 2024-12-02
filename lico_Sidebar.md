@@ -1,4 +1,5 @@
-<summary>소개</summary>
+<details>
+<summary>토글 접기/펼치기</summary>
 <div markdown="1">
 
 * [프로젝트 소개](링크)
