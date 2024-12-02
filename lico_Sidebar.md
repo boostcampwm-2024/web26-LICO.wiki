@@ -7,7 +7,29 @@
 
 </div>
 </details>
+<details>
 
+[데일리 스크럼](링크)
+<details>
+<summary>회의록</summary>
+<div markdown="1">
+
+* [프로젝트 소개](링크)
+* [팀원 소개](링크)
+
+</div>
+</details>
+
+<details>
+<summary>개발일지</summary>
+<div markdown="1">
+
+* [프로젝트 소개](링크)
+* [팀원 소개](링크)
+
+</div>
+</details>
+<details>
 ## 문서
 ### 데일리 스크럼
 
