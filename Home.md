@@ -1,1 +1,1 @@
-Welcome to the web26-LICO wiki!
+프로젝트 소개
