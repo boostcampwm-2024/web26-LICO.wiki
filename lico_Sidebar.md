@@ -6,8 +6,6 @@
 * [팀원 소개](링크)
 
 </div>
-</details>
-<details>
 
 [데일리 스크럼](링크)
 <details>
