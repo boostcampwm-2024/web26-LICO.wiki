@@ -61,6 +61,7 @@
 <div markdown="1">
 
 * [nestJS 환경변수 관리법](nestJS-환경변수-관리)
+* [프로필 이미지 업로드](프로필-이미지-업로드)
 
 </div>
 </details>
