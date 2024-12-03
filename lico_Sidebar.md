@@ -105,33 +105,7 @@
 <summary>🎳 트러블 슈팅</summary>
 <div markdown="1">
 
-<details>
-<summary>J010 고은수</summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>J106 박민석</summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>J207 임국희</summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>J254 최명권</summary>
-<div markdown="1">
-
-</div>
-</details>
+* [AI 채팅 필터 적용에 따른 채팅 지연 문제](AI-채팅-필터-적용에-따른-채팅-지연-문제)
 
 </div>
 </details>
