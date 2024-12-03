@@ -36,7 +36,7 @@
 </details>
 
 <details>
-<summary>설계 문서</summary>
+<summary>🗃 설계 문서</summary>
 <div markdown="1">
 
 * [📐아키텍처](📐아키텍처)
