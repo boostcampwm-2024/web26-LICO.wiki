@@ -36,6 +36,15 @@
 </details>
 
 <details>
+<summary>설계 문서</summary>
+<div markdown="1">
+
+* [📐아키텍처](📐아키텍처)
+
+</div>
+</details>
+
+<details>
 <summary>회고록</summary>
 <div markdown="1">
 
