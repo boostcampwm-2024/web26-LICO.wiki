@@ -1,5 +1,5 @@
 <details>
-<summary>소개</summary>
+<summary>👋 소개</summary>
 <div markdown="1">
 
 * [프로젝트 소개](Home)
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-<summary>개발일지</summary>
+<summary>🗓️ 개발일지</summary>
 <div markdown="1">
 
 * [프로젝트 소개](링크)
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary>회고록</summary>
+<summary>🕵️‍♂️ 회고록</summary>
 <div markdown="1">
 
 * [팀회고 1️⃣주차](팀회고-1%EF%B8%8F⃣주차)
@@ -60,7 +60,7 @@
 </details>
 
 <details>
-<summary>멘토링 일지</summary>
+<summary>💪 멘토링 일지</summary>
 <div markdown="1">
 
 * [week1](1주차-멘토링-일지)
@@ -71,7 +71,7 @@
 </details>
 
 <details>
-<summary>트러블 슈팅</summary>
+<summary>🎳 트러블 슈팅</summary>
 <div markdown="1">
 
 * [개인회고](링크)
@@ -81,7 +81,7 @@
 
 
 <details>
-<summary>발표자료</summary>
+<summary>💽 발표자료</summary>
 <div markdown="1">
 
 <details>
