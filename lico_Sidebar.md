@@ -43,6 +43,7 @@
 <div markdown="1">
 
 * [hls.js로 알아보는 스트리밍](hls.js로-알아보는-스트리밍)
+* [hls.js 사용을 위한 useHls 커스텀 훅 구현](hls.js-사용을-위한-useHls-커스텀-훅-구현)
 * [브라우저 WebSocket 관리에서 SharedWorker 도입 검토](브라우저-WebSocket-관리에서-SharedWorker-도입-검토)
 
 </div>
