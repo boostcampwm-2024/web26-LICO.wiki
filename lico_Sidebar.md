@@ -31,8 +31,33 @@
 <summary>🗓️ 개발일지</summary>
 <div markdown="1">
 
-* [프로젝트 소개](링크)
-* [팀원 소개](팀원-소개)
+<details>
+<summary>J010 고은수</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J106 박민석</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J207 임국희</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J254 최명권</summary>
+<div markdown="1">
+
+</div>
+</details>
 
 </div>
 </details>
@@ -76,7 +101,33 @@
 <summary>🎳 트러블 슈팅</summary>
 <div markdown="1">
 
-* [개인회고](링크)
+<details>
+<summary>J010 고은수</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J106 박민석</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J207 임국희</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>J254 최명권</summary>
+<div markdown="1">
+
+</div>
+</details>
 
 </div>
 </details>
