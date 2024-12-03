@@ -40,6 +40,7 @@
 <div markdown="1">
 
 * [📐아키텍처](📐아키텍처)
+* [🧮ERD DB 설계](🧮ERD-DB-설계)
 
 </div>
 </details>
