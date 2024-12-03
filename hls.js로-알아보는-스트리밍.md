@@ -1,6 +1,3 @@
-
-# hls.js로 알아보는 스트리밍
-
 ## 들어가며
 
 HTTP Live Streaming(HLS)은 Apple이 개발한 스트리밍 프로토콜로, iOS와 Safari에서는 네이티브로 지원되어 `<video>` 태그에 스트림 주소를 직접 넣기만 해도 쉽게 스트리밍이 가능합니다. 하지만 Chrome, Firefox와 같은 다른 브라우저에서는 이러한 네이티브 지원이 없어 `Media Source Extensions(MSE)`라는 웹 API를 활용해 직접 구현해야 합니다. 이 환경적 차이를 극복하고 크로스 브라우저 환경에서 HLS 스트리밍을 가능하게 해주는 것이 바로 **hls.js**입니다.
