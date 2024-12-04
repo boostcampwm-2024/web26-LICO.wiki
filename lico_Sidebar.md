@@ -37,7 +37,7 @@
 
 * [OAuth 소셜로그인](OAuth-소셜로그인)
 * [WebStudio 개발기](WebStudio-개발기)
-* [WebStudio 사용성 개선](WebStudio-사용성-개선)
+* [WebStudio 개선](WebStudio-개선)
 
 </div>
 </details>
