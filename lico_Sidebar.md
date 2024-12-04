@@ -35,6 +35,8 @@
 <summary>J010 고은수</summary>
 <div markdown="1">
 
+* [OAuth 소셜로그인](OAuth-소셜로그인)
+
 </div>
 </details>
 
