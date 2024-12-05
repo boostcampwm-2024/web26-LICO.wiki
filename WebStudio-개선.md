@@ -93,3 +93,10 @@ return () => {
 
 - 컴포넌트 언마운트 시 애니메이션 프레임 정리
 - 메모리 누수 방지
+
+**스튜디오 페이지에서 나갔을 때 스튜디오 상태 cleanup**
+<img width="423" alt="스크린샷 2024-12-05 오후 3 28 44" src="https://github.com/user-attachments/assets/2cb03037-009b-4a8b-80c2-d2dd93a28608">
+
+
+- StudioPage 벗어날 때 cleanup 실행
+- 메모리 누수 방지
